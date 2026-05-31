@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Mashood</h1>
+<h1 align="center">Hi 👋, I'm Mashhood</h1>
 <h3 align="center">Full Stack Developer | Django | Python | JavaScript</h3>
 
 <p align="center">
